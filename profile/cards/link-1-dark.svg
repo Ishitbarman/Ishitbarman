@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="92" viewBox="0 0 300 92" role="img" aria-label="Portfolio">
+<style>@font-face{font-family:J;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAP0ABAAAAAACBAAAAOaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAZBEICoQcgz0LGAABNgIkAywEIAWERgcgDAcbgQbILgdsItNgvgYjGii1b8t9YKyX35FhPfuigVrw/7nWd+5Lumsm+QTkgCSCJRZ69F92W2s0oVFsUZjV8/N25TvRMyd48fd2Vn98Rm9XcFzD3RZlkiqpRABc6mVOgcdgOFvHpuBcrTb6IkUsWYFW//sHlIWw209d65LUhaw2JXBChbGoNIv7HyAWtv9xquZZIjY/BjwXinGsc+gaVEtjoW4rUA3GGFYM97zYK0jMK44dxi54gS9HoAAAGEdEHEcSWSIQNGigTq+yEcx5QF4AHdKEBYbu+x8kvA5sgSajCn8IyMsAE+bpcJZpwBwIwQNkCinb/LCP7kdfkMDCsA9YilZrKTGSCwxZtl7+IostAD7DAB/7n+F+Ft0C+vwOLDA9tEiIZBioYKCDva+VvAHAxUOiMbBDKniOWKQEAAEDKGnvwRbAvgEMOFDBEajgrQNKlHBgnQJFA2Px/yoNbsuGZmzNiuUERp4pztkBiACqQABPgRdADagAADbQ53kzr3NxIVsR7MqKXMutrZJ47174MLO0NJeVj0xuxkcXFO2uVoSwAiIbjWpIF1omFobvGVh9rltFDqSnZ8wX8dJIs+mls5cmcktNIrHxaisgNOWihbvpuai4sDmnkavwlRUe5B065FqV/neZJiVDXliQidQpZaL7okj8TCJ+ECJ8GFhlVhtKe5pq9nU77m/d6r4x3wag8vam4JTxu71gYSLWRsXUkg+XTEy4b6DvCQNR6eIVkdqbv5Cf2qsgiktQjstbZNBUTaKCWCBRYoJALmBzdyBSfjVtjrPVbUgrCZ/2I6n4hDKyFZT91pYq+2VmeXNs81v5Zk8krTAQ9Qq9Dwi4Dw0+BgvwIBWq2doKwDKwmnM0nhGwutd93c52mf/Njdw/4OfXE+Bx/edffxK/0BH7DikDIPzjtC062ByGMGDXY3Rfu0QVktWV8EIxut2OAj8gAqInZDwnJdg5x/CBOxzFs8B7gYykwS8yRb6QM+UZeQNuKVFnW0716VMICjRRSkYVFVMg/GIlBLAJ05LQKcOT0KDI5MM05FoglD5KvHIILx9LgqLDqYLpYDE2IX0EGhKsZgiLQ8F0/I0ZMmbU6PSUP9fyD00YKZMW5cvYvL3Q+4bNBTDaIPaK3qPGRrxMi+0KUB9HnreOhakgsqnz5gl4Shg7KNazpJ1H46QbdnJnqM7vCaRiHcG04jYYNO66tQiObSx/iUCsryU/O+MHAA==) format("woff2")}
+text{font-family:J,monospace;white-space:pre}
+.pop,.flip{transform-box:fill-box;transform-origin:center}.grow{transform-box:fill-box;transform-origin:top}.noise,.sweep{opacity:0}
+.pop{animation:pop 13s linear infinite backwards}@keyframes pop{0%{opacity:0;transform:scale(.2)}2.5%{opacity:1;transform:scale(1.14)}4%,78%{opacity:1;transform:none}81%,100%{opacity:0;transform:scale(.2)}}
+.d0{animation-delay:0s}
+.d2{animation-delay:0.1s}
+.d3{animation-delay:0.15s}
+.d5{animation-delay:0.25s}
+.d6{animation-delay:0.3s}
+.d8{animation-delay:0.4s}
+.d10{animation-delay:0.5s}
+.d11{animation-delay:0.55s}
+.d13{animation-delay:0.65s}
+.d14{animation-delay:0.7s}
+.d16{animation-delay:0.8s}
+.d18{animation-delay:0.9s}
+.d19{animation-delay:0.95s}
+.d21{animation-delay:1.05s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="298" height="90" rx="18" fill="#0D0916" stroke="#2A1D45" stroke-width="2"/>
+<rect x="19" y="72" width="10" height="10" rx="2" fill="#3B1578" class="pop d0"/>
+<rect x="38.4" y="72" width="10" height="10" rx="2" fill="#B78CFF" class="pop d2"/>
+<rect x="57.8" y="72" width="10" height="10" rx="2" fill="#8B3DFF" class="pop d3"/>
+<rect x="77.2" y="72" width="10" height="10" rx="2" fill="#5B21B6" class="pop d5"/>
+<rect x="96.6" y="72" width="10" height="10" rx="2" fill="#3B1578" class="pop d6"/>
+<rect x="116" y="72" width="10" height="10" rx="2" fill="#B78CFF" class="pop d8"/>
+<rect x="135.4" y="72" width="10" height="10" rx="2" fill="#8B3DFF" class="pop d10"/>
+<rect x="154.8" y="72" width="10" height="10" rx="2" fill="#5B21B6" class="pop d11"/>
+<rect x="174.2" y="72" width="10" height="10" rx="2" fill="#3B1578" class="pop d13"/>
+<rect x="193.6" y="72" width="10" height="10" rx="2" fill="#B78CFF" class="pop d14"/>
+<rect x="213" y="72" width="10" height="10" rx="2" fill="#8B3DFF" class="pop d16"/>
+<rect x="232.4" y="72" width="10" height="10" rx="2" fill="#5B21B6" class="pop d18"/>
+<rect x="251.8" y="72" width="10" height="10" rx="2" fill="#3B1578" class="pop d19"/>
+<rect x="271.2" y="72" width="10" height="10" rx="2" fill="#B78CFF" class="pop d21"/>
+<path transform="translate(48.4 18) scale(1.58)" d="M12 2.5a9.5 9.5 0 1 0 0 19a9.5 9.5 0 0 0 0-19zM2.5 12h19M12 2.5c5.5 5.5 5.5 13.5 0 19M12 2.5c-5.5 5.5-5.5 13.5 0 19" fill="none" stroke="#B78CFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100.4" y="47" font-size="28" font-weight="700" fill="#F3EDFF" >Portfolio</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="92" viewBox="0 0 300 92" role="img" aria-label="GitHub">
+<style>@font-face{font-family:J;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB9QAAANvAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwATBEICoN8gygLFgABNgIkAygEIAWERgcgDAcbUAbIHoNtyznmMlRVHIhyqf2efDz8/1zVfT/VlAwgK2BUpBBt10ggyw4Ad4UcBLsKyO2Z/P1ae6eGRhbTlb+YyZ7Z2l/Eph9RpZKZS4iVRCYRmuV/YdnE5fh/i47ZAO+ijLM5Md7b2hZQBnPQ2ECTAuoCefMcG5y3OQkHkF7adxZoAgihXgicgRHkuuyjmj5zYAKMKlCCEWq4Nmrxia0cjoMdsXxpPwFmSoIVpbF1hycKxhOAisO5sVpJtNdX0ur0oIZ0KK0G5qXpsQYTLSDRQKuGvzB3KoBfzaJk/z/fkv0fQ3qA6vyPD6R+6RM96IRQL6ENNfpQH9gQxCpg014uqnIIbWhlQooWAIEEUZuekVaD9DtIyNCGRrBq89FArl6SzOYWopQwq8Thl5VPytvyvNwXAAhR0hzkoA1QjxO4hg5tw0yPxK3hcHGzPk0ym5lbt7Jyh96/D031w4di7907efV1nngpNb4q9t6EKo9C49u3ha5IRVZU8ixPMBzFOeTNqOVFUXWJxbh15VT9QoBZBYV5NE2FpppC0xiikKfGorCeO4rttVn62y2HXqiqv1TnPofGZ6SpayNbs9LW1F6zDE/r6vaztcvtu6wPIQU1ozWEAqhvO/qbbKtd6S6Dwc87fT/67sg5Uz5azTV0LBpof+gS2qxHT2UHuz78EPpNxz0id7jOI+5GqGk2wU5T5AxKoBkY2P3SfnFX1v2dBMFFM9ODzkPx8PTu+Ztdb5wsOhKhtCF0APumdiYrayiyp3JyZ8q3gaG0WpDMzk4WwI8h9aNDrYZW5UwzzAdpWJYirlEhjayU5Rcblh0N/xmz7Df48vrCGdj988u/f8aXWWk++0atBIKP6U6rR/Cfrg5UdCRPq805oAcZVBwASsXuBz4L5E6qd0+tAO6XSSgckolKA56FkgldfDFJM++ZzHhnTMUQcaZGJxN0rUFK5IImujG16rVjmmsi/8VaMGMpXgwnrhfGiQrxaMOL8prmExIQhPXxwdpIOCFxskG8OF65MT4BiiiOZIqPRBbCiyMwKjBo9HoXwZURphVdpV6fNvWn19aaP7GyHU+wQXpjjMCgnJcw0QJ8Ldx56AgJL8zHY+2wVgosiCfN2lSRIAwTyOqQSAEho99TuFXw4MWQJ7RLvtdXTEOrV4YBQvajKL+lPQo=) format("woff2")}
+text{font-family:J,monospace;white-space:pre}
+.pop,.flip{transform-box:fill-box;transform-origin:center}.grow{transform-box:fill-box;transform-origin:top}.noise,.sweep{opacity:0}
+.pop{animation:pop 13s linear infinite backwards}@keyframes pop{0%{opacity:0;transform:scale(.2)}2.5%{opacity:1;transform:scale(1.14)}4%,78%{opacity:1;transform:none}81%,100%{opacity:0;transform:scale(.2)}}
+.d2{animation-delay:0.1s}
+.d4{animation-delay:0.2s}
+.d5{animation-delay:0.25s}
+.d7{animation-delay:0.35s}
+.d8{animation-delay:0.4s}
+.d10{animation-delay:0.5s}
+.d12{animation-delay:0.6s}
+.d13{animation-delay:0.65s}
+.d15{animation-delay:0.75s}
+.d16{animation-delay:0.8s}
+.d18{animation-delay:0.9s}
+.d20{animation-delay:1s}
+.d21{animation-delay:1.05s}
+.d23{animation-delay:1.15s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="298" height="90" rx="18" fill="#F7F3FE" stroke="#DACDF3" stroke-width="2"/>
+<rect x="19" y="72" width="10" height="10" rx="2" fill="#A274F0" class="pop d2"/>
+<rect x="38.4" y="72" width="10" height="10" rx="2" fill="#CDB5F7" class="pop d4"/>
+<rect x="57.8" y="72" width="10" height="10" rx="2" fill="#3F0F8C" class="pop d5"/>
+<rect x="77.2" y="72" width="10" height="10" rx="2" fill="#6D28D9" class="pop d7"/>
+<rect x="96.6" y="72" width="10" height="10" rx="2" fill="#A274F0" class="pop d8"/>
+<rect x="116" y="72" width="10" height="10" rx="2" fill="#CDB5F7" class="pop d10"/>
+<rect x="135.4" y="72" width="10" height="10" rx="2" fill="#3F0F8C" class="pop d12"/>
+<rect x="154.8" y="72" width="10" height="10" rx="2" fill="#6D28D9" class="pop d13"/>
+<rect x="174.2" y="72" width="10" height="10" rx="2" fill="#A274F0" class="pop d15"/>
+<rect x="193.6" y="72" width="10" height="10" rx="2" fill="#CDB5F7" class="pop d16"/>
+<rect x="213" y="72" width="10" height="10" rx="2" fill="#3F0F8C" class="pop d18"/>
+<rect x="232.4" y="72" width="10" height="10" rx="2" fill="#6D28D9" class="pop d20"/>
+<rect x="251.8" y="72" width="10" height="10" rx="2" fill="#A274F0" class="pop d21"/>
+<rect x="271.2" y="72" width="10" height="10" rx="2" fill="#CDB5F7" class="pop d23"/>
+<path transform="translate(73.6 18) scale(1.58)" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#6D28D9"/>
+<text x="125.6" y="47" font-size="28" font-weight="700" fill="#170B2B" >GitHub</text>
+</svg>

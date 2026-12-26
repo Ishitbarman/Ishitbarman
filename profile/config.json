@@ -1,0 +1,48 @@
+{
+  "username": "Ishitbarman",
+  "name": "ISHIT",
+  "role": "Information Science & Engineering student",
+  "location": "Mysuru, India",
+  "photo": { "file": "avatar.jpg", "crop": { "left": 202, "top": 95, "size": 418 } },
+  "about": [
+    { "message": "student today, founder tomorrow. still hungry", "date": "now" },
+    { "message": "technical lead at IEEE Computer Society JSSSTU", "date": "aug 2026" },
+    { "message": "cybersecurity lead at DSC-JSSSTU", "date": "oct 2025" },
+    { "message": "joined GitHub", "date": "mar 2025" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "C", "icon": "c" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "hideLanguages": ["Jupyter Notebook"],
+  "projects": [
+    { "name": "Jarvis", "private": true, "description": "Personal AI assistant for Windows with voice, web research and PC control.", "language": "Python", "tags": ["ai", "voice", "windows"] },
+    { "name": "Mukhbir", "url": "https://github.com/Ishitbarman/mukhbir", "description": "Know who your laptop is talking to: which apps are online and where they connect.", "language": "Rust", "tags": ["security", "desktop"] },
+    { "name": "WanderLust", "url": "https://github.com/Ishitbarman/WanderLust", "description": "Travel stay listings with reviews, maps and image uploads.", "language": "JavaScript", "tags": ["express", "mongodb", "maps"] },
+    { "name": "Portfolio", "url": "https://github.com/Ishitbarman/portfolio", "description": "Sides of Ishit: one person, three sides. Web dev, AI/ML and cybersecurity.", "language": "TypeScript", "tags": ["next.js", "three.js"] }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "website", "url": "https://ishitbarman.vercel.app" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/Ishitbarman" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/ishit-barman" },
+    { "label": "Email", "icon": "email", "url": "mailto:ishitbarman2006@gmail.com" }
+  ],
+  "colours": {
+    "light": { "card": "#F7F3FE", "border": "#DACDF3", "text": "#170B2B", "muted": "#6A5B85", "squares": ["#E9E1F8", "#CDB5F7", "#A274F0", "#6D28D9", "#3F0F8C"] },
+    "dark": { "card": "#0D0916", "border": "#2A1D45", "text": "#F3EDFF", "muted": "#9D8FBA", "squares": ["#1A1030", "#3B1578", "#5B21B6", "#8B3DFF", "#B78CFF"] }
+  }
+}
